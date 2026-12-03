@@ -8,6 +8,16 @@ Los Angeles. Software for music, sports, entertainment, electric vehicles, and l
 
 [digitalcurrensy.com](https://www.digitalcurrensy.com) · [Label IQ](https://app.labeliq.ai) · [Adrian Swish](https://adrianswish.xyz)
 
+<p align="center">VALUE & COMPUTE · VOL. 13</p>
+
+<p align="center">
+  <a href="https://www.adrianswish.xyz/newsletter/vol-13"><img src="assets/vc-vol-13.jpg" alt="Value & Compute, Vol. 13 — The Hands Are Mine Now" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.adrianswish.xyz/newsletter/vol-13">Read</a> · <a href="https://valuecompute.substack.com/p/value-and-compute-the-hands-are-mine">Substack</a> · <a href="https://medium.com/@labeliqai/value-compute-the-hands-are-mine-now-7ac21dbca218">Medium</a>
+</p>
+
 ## Public work
 
 | | |
